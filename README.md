@@ -27,14 +27,6 @@ Built for practicing examples from **MDN**, **Stack Overflow**, and docs locally
 2. Hover over a code block and click the blue **Save** button in the top-right corner.
 3. The button flashes green (`Saved .ext`) and downloads `snippet_<timestamp>.<ext>` to your Downloads folder, ready to open in your editor.
 
-## Files
-
-| File | Description |
-| :--- | :--- |
-| `manifest.json` | Manifest V3 configuration and content script rules |
-| `content.js` | Language detection, button injection, and Blob download logic |
-| `styles.css` | Hover button styling and saved-state feedback |
-
 ## License
 
-Personal / MIT
+MIT
