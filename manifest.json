@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Snippet Sandbox",
+  "version": "1.0",
+  "description": "Hover over any code block to download it as a ready-to-run file.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
