@@ -1,4 +1,4 @@
-// Map common CSS language class names to file extensions
+
 function getExtension(codeEl, preEl) {
   const classes = `${codeEl.className || ""} ${preEl.className || ""}`.toLowerCase();
 
@@ -9,7 +9,6 @@ function getExtension(codeEl, preEl) {
   if (classes.includes("python") || classes.includes("lang-py")) return "py";
   if (classes.includes("bash") || classes.includes("shell") || classes.includes("sh")) return "sh";
 
-  // Fallback quick-check based on code content
   const text = codeEl.innerText;
   if (text.includes("#include") && text.includes("int main")) return "cpp";
   if (text.includes("<!DOCTYPE html") || text.includes("</html>")) return "html";
@@ -19,14 +18,12 @@ function getExtension(codeEl, preEl) {
 }
 
 function attachButtonToPre(pre) {
-  // Avoid adding duplicate buttons
   if (pre.dataset.sandboxAttached) return;
   const code = pre.querySelector("code") || pre;
   if (!code.innerText.trim()) return;
 
   pre.dataset.sandboxAttached = "true";
 
-  // Ensure the <pre> can hold an absolutely positioned button
   const currentPos = window.getComputedStyle(pre).position;
   if (currentPos === "static") {
     pre.style.position = "relative";
@@ -52,7 +49,8 @@ function attachButtonToPre(pre) {
     a.remove();
     URL.revokeObjectURL(url);
 
-    // Visual feedback
+
+
     btn.textContent = `Saved .${ext}`;
     btn.classList.add("saved");
     setTimeout(() => {
@@ -64,14 +62,12 @@ function attachButtonToPre(pre) {
   pre.appendChild(btn);
 }
 
-// 1. Scan all code blocks currently on the page
 function scanCodeBlocks() {
   document.querySelectorAll("pre").forEach(attachButtonToPre);
 }
 
 scanCodeBlocks();
 
-// 2. Watch for dynamically loaded code blocks (e.g., SPAs / navigation)
 const observer = new MutationObserver(() => {
   scanCodeBlocks();
 });

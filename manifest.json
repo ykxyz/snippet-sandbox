@@ -5,6 +5,7 @@
   "description": "Hover over any code block to download it as a ready-to-run file.",
   "content_scripts": [
     {
+      
       "matches": ["<all_urls>"],
       "js": ["content.js"],
       "css": ["styles.css"],
