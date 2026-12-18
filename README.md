@@ -2,7 +2,7 @@
 
 A lightweight Manifest V3 Chrome/Chromium extension that adds a hover **Save** button to code blocks on any webpage, detects the programming language, and downloads the snippet as a ready-to-run file.
 
-Built for practicing examples from **The Odin Project**, **MDN**, **Stack Overflow**, and docs locally without manual copy-pasting.
+Built for practicing examples from **MDN**, **Stack Overflow**, and docs locally without manual copy-pasting.
 
 ## Features
 
