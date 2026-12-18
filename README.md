@@ -23,7 +23,7 @@ Built for practicing examples from **MDN**, **Stack Overflow**, and docs locally
 
 ## Usage
 
-1. Visit any page with code blocks (e.g., The Odin Project, MDN).
+1. Visit any page with code blocks 
 2. Hover over a code block and click the blue **Save** button in the top-right corner.
 3. The button flashes green (`Saved .ext`) and downloads `snippet_<timestamp>.<ext>` to your Downloads folder, ready to open in your editor.
 
